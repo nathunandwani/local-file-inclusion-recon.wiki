@@ -1,4 +1,4 @@
-Welcome to the LFI_reconnaissance wiki!
+Welcome to the local-file-inclusion-recon wiki!
 
 Python script specifically made to find interesting files by leveraging a local file inclusion vulnerability.
 
